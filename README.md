@@ -4,8 +4,6 @@
 
 MOMENTUM is a cross-device personal productivity and life-management platform built with an Apple-inspired monochrome light/dark design system, PWA installability, and authenticated SQLite cloud synchronization.
 
----
-
 ## 1. Visual Design System
 
 MOMENTUM uses a calm, monochrome palette paired with system Light & Dark modes:
