@@ -1,7 +1,6 @@
 # MOMENTUM — My Personal Life Operating System
 
 
-
 MOMENTUM is a cross-device personal productivity and life-management platform built with an Apple-inspired monochrome light/dark design system, PWA installability, and authenticated SQLite cloud synchronization.
 
 ## 1. Visual Design System
